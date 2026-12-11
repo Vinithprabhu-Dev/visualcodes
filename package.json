@@ -3,7 +3,7 @@
   "version": "1.0.0",
   "private": true,
   "description": "Visual QR Codes - turn your QR code into art, with a free browser-based studio",
-  "homepage": "https://quickresponse.vercel.app",
+  "homepage": "https://quickresponse-eight.vercel.app",
   "scripts": {
     "start": "python3 -m http.server 8080"
   }

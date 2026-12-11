@@ -2,7 +2,7 @@
 
 Turn your QR code into art. A gallery of visual QR codes plus a free, fully client-side studio that makes your own.
 
-Live at https://quickresponse.vercel.app
+Live at https://quickresponse-eight.vercel.app
 
 ## Pages
 

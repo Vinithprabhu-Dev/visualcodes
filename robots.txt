@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://quickresponse.vercel.app/sitemap.xml
+Sitemap: https://quickresponse-eight.vercel.app/sitemap.xml
